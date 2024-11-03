@@ -14,6 +14,5 @@ Welcome to the knowledge base for **xpcatalyst**. Here, you’ll find documentat
 ---
 
 ### Credits
-The concept of a "campus" idea was inspired by **[Aram Harutyunyan](https://www.linkedin.com/in/stimela/)**, a talented designer. 🙏
+The concept of a "[campus](https://www.behance.net/gallery/186193951/Campus-Knowledge-Share-Online-Platform)" idea was inspired by **[Aram Harutyunyan](https://www.linkedin.com/in/stimela/)**, a talented designer. 🙏
 
-Campus : https://www.behance.net/gallery/186193951/Campus-Knowledge-Share-Online-Platform
