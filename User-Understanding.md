@@ -1,39 +1,25 @@
 
 ## Personas
 
-| 👨‍💻  Saad     | Junior Developer, 28y, Nigeria                                                                                         |
+| 👨🏿‍💻  Saad     | Junior Developer, 28y, Nigeria                                                                                         |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | **Background**  | Recently graduated from a bootcamp, in professional retraining after 5 years in pharmacy                               |
 | **Needs**       | • First tech job opportunity<br>• Skill improvement<br>• Professional networking<br>• Portfolio development            |
-| **Pain Points** | • Financial constraints (family)<br>• Limited time (2 months)                                                          |
+| **Pain Points** | • Financial constraints (family)<br>• Limited time (2 months)<br>•Limited professional connections<br>• Experience gap for entry-level positions<br>• Lack of real-world project experience                                                     |
 | **Gains**       | • Technical skills growth<br>• LinkedIn recommendations<br>• GitHub portfolio & activity<br>• Professional connections |
 | **Contributes** | • Technical articles<br>• Project feedback<br>• Peer collaboration<br>• User testing                                   |
 
-- **Pain Points**
-  - Experience gap for entry-level positions
-  - Lack of real-world project experience
-  - Limited professional connections
 
-
-### 👩‍🏫 Mentor
-
-| Profile: Klara |  |
-|----------------|--|
-| Age | 42 years old |
-| Role | Senior Developer |
-| Location | Ukraine |
+| 👩‍🏫 Sofia | Senior Developer > Mentor, 42y, Urkaine |
+|----------------|-----------------------------------------|
 | **Seeks** | • Knowledge sharing<br>• Leadership growth<br>• Personal project development<br>• Professional visibility |
 | **Faces** | • Very limited time availability |
 | **Gains** | • GitHub recognition<br>• Educational perks<br>• Sponsorship opportunities<br>• Leadership experience |
 | **Contributes** | • 30min/week mentoring<br>• Technical guidance<br>• Architecture review<br>• Project management support |
 
-### 🏢 Organization
 
-| Profile: Valentin |                                                                                      |
+| 👨🏾‍💼 Valentin | NGO Leader, 48y, France                                                                       |
 | ----------------- | ------------------------------------------------------------------------------------ |
-| Age               | 48 years old                                                                         |
-| Role              | NGO Leader                                                                           |
-| Location          | France                                                                               |
 | **Seeks**         | • Bird tracking application<br>• Digital transformation<br>• Cost-effective solution |
 | **Faces**         | • Limited budget<br>• Minimal technical knowledge                                    |
 | **Gains**         | • Custom application<br>• Tech industry connections<br>• Digital expertise           |
