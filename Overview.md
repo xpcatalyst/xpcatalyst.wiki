@@ -18,6 +18,11 @@ Key features:
 - **Real-World Impact**: creating solutions that meet real user needs.
 - **Positive Impact**: connects developers with meaningful, volunteer-driven projects.
 
+
+## Notes on Design
+Aesthetics of chemistry/atoms/molecules/reaction, to express the work of several people, possible synergies, the emergence of solutions.
+
+
 ## State of the Art
 | Category              | Resource                                                                                                                                                       | Notes                                   |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
