@@ -1,18 +1,17 @@
-# Welcome to the xpcatalyst Wiki!
-
-Welcome to the knowledge base for **xpcatalyst**. Here, you’ll find documentation and resources to help you understand the platform, its design, and its goals.
+# Welcome to the XP Catalyst Wiki!
 
 ## 📺 Demo
-- [Live Demo (Staging branch)](https://staging--xpcatalyst.netlify.app)
+- [Live Demo (Staging branch)](https://staging--xpcatalyst.netlify.app): currently "working" pages "/", "/projects", "/campus", "/dashboard"
 
 ## 📖 Documentation
-- [[Overview]] – Get an overview of the platform’s purpose and objectives.
-- [[User Understanding]] – Insights into user personas, journeys, and needs.
-- [[Technical Architecture]] – A detailed look at the technical setup and architecture.
-- [[Growth & Challenges]] – Learn about our growth strategies and the challenges we face.
+- [[Overview]] - Motivation
+- [[User Understanding]] - Personas & Use Cases
+- [[Technical Architecture]]
+- [[Growth & Challenges]]
 
 ---
 
 ### Credits
-The concept of a "[campus](https://www.behance.net/gallery/186193951/Campus-Knowledge-Share-Online-Platform)" idea was inspired by **[Aram Harutyunyan](https://www.linkedin.com/in/stimela/)**, a talented designer. 🙏
+- The concept of a "[campus](https://www.behance.net/gallery/186193951/Campus-Knowledge-Share-Online-Platform)" idea was inspired by **[Aram Harutyunyan](https://www.linkedin.com/in/stimela/)**, a talented designer. 🙏
+- Images from unsplash
 
