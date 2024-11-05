@@ -1,7 +1,9 @@
 # Welcome to the XP Catalyst Wiki!
 
 ## 📺 Demo
-- [Live Demo (Staging branch)](https://staging--xpcatalyst.netlify.app): currently "working" pages "/", "/projects", "/campus", "/dashboard"
+- [Live Demo (Staging branch)](https://staging--xpcatalyst.netlify.app)
+
+5 currently "working" pages: "/", "/projects", "/templateds/[slug]", "/campus", "/dashboard"
 
 ## 📖 Documentation
 - [[Motivation]]
