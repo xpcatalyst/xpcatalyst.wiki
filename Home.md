@@ -3,7 +3,13 @@
 ## 📺 Demo
 - [Live Demo (Staging branch)](https://staging--xpcatalyst.netlify.app)
 
-5 currently pages: "/", "/projects", "/templateds/[slug]", "/campus", "/dashboard"
+5 pages: 
+- "/", 
+- "/projects", 
+- "/templates/[slug]", 
+- "/campus", 
+- "/dashboard"
+
 
 ## 📖 Documentation
 - [[Motivation]]
