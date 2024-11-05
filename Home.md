@@ -4,7 +4,7 @@
 - [Live Demo (Staging branch)](https://staging--xpcatalyst.netlify.app): currently "working" pages "/", "/projects", "/campus", "/dashboard"
 
 ## 📖 Documentation
-- [[Overview]] - Motivation
+- [[Overview]]
 - [[User Understanding]] - Personas & Use Cases
 - [[Technical Architecture]]
 - [[Growth & Challenges]]
