@@ -31,7 +31,7 @@
 | **Needs**       | • Demo/Showcase project for Fastify <br>• Create a React SPA with vite/fastify |
 | **Pain Points** | • https://github.com/fastify/demo/issues                                                |
 | **Gains**       | • Demo project for Fastify |
-| **Contributes** | • Expert Feedbacks  <br>•Code Architecture  <br>• Technical Articles |
+| **Contributes** | • Expert Feedbacks  <br>• Code Architecture <br>• Technical Articles |
 
 
 ## Use Cases
