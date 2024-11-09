@@ -27,10 +27,13 @@ graph TB
 ```
 
 
-## File Structure - Clean/Layers Architecture With Nuxt
+## Clean Architecture With Nuxt And Layers
+
+Current attempt: staging branch, layers/newsletter folder
+
+### File structure
 
 ```
-
 .
 ├── app
 │   ├── app.vue
@@ -78,7 +81,8 @@ graph TB
 ```
 
 
-Implementation & Testing
+### Diagram
+
 ![20241103-NuxtCleanArchitecture](https://github.com/user-attachments/assets/7e15d91c-1a16-4130-aa9a-47b5a594ed2a)
 
 
