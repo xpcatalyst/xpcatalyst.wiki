@@ -15,7 +15,7 @@
 | **Seeks** | • Knowledge sharing<br>• Leadership growth<br>• Personal project development<br>• Professional visibility |
 | **Faces** | • Very limited time availability |
 | **Gains** | • GitHub recognition<br>• Educational perks<br>• Sponsorship opportunities<br>• Leadership experience |
-| **Contributes** | • 30min/week mentoring<br>• Technical guidance<br>• Architecture review<br>• Project management support |
+| **Contributes** | • 30min/week mentoring<br>• Technical guidance<br>• Architecture review<br>• Project management support <br>• Propose a community projects |
 
 
 | 👨🏾‍💼 Valentin | NGO Leader, 48y, France                                                                       |
@@ -24,6 +24,14 @@
 | **Faces**         | • Limited budget<br>• Minimal technical knowledge                                    |
 | **Gains**         | • Custom application<br>• Tech industry connections<br>• Digital expertise           |
 | **Contributes**   | • Professional recommendations<br>• Platform sponsorship<br>• Real-world use cases   |
+
+
+| 👨🏿‍💻👩🏼‍💻👩‍💻  Fastify     | Open source dev team                                                                                        |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **Needs**       | • Demo/Showcase project for Fastify <br>• Create a React SPA with vite/fastify |
+| **Pain Points** | • https://github.com/fastify/demo/issues                                                |
+| **Gains**       | • Demo project for Fastify |
+| **Contributes** | • Expert Feedbacks  <br>•Code Architecture  <br>• Technical Articles |
 
 
 ## Use Cases
